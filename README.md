@@ -1,1 +1,0 @@
-# bynBuild-Noor_AlQuran
