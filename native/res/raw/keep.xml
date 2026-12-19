@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@drawable/ic_stat_noor,@drawable/ic_noor_fg,@raw/adhan,@mipmap/ic_noor,@mipmap/ic_launcher" />
