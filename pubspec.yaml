@@ -23,8 +23,7 @@ dependencies:
   timezone: ^0.10.1
   geolocator: ^14.0.2
   flutter_compass: ^0.8.1
-  file_picker: ^10.3.0
-  speech_to_text: ^7.3.0
+  file_picker: ^10.3.1
 
 flutter:
   uses-material-design: true
